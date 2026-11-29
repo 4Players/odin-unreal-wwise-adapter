@@ -8,7 +8,7 @@
     "Linux",
     "Android"
   ],
-  "VersionName": "1.0",
+  "VersionName": "2.0",
   "FriendlyName": "4Players ODIN Unreal Wwise Adapter Plugin",
   "Description": "Provides an AkInputAudioComponent for integrating ODIN Voice Chat v2 with Wwise Audio for Unreal.",
   "Category": "Audio",

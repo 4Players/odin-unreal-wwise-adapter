@@ -1,4 +1,4 @@
-/* Copyright (c) 2022-2024 4Players GmbH. All rights reserved. */
+/* Copyright (c) 2022-2026 4Players GmbH. All rights reserved. */
 
 #include "AkOdinInputComponent.h"
 #include "Misc/ScopeLock.h"
