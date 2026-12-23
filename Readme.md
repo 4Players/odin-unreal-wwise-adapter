@@ -6,9 +6,11 @@ This is an optional Unreal Engine plugin that provides an Audio Input Component 
 
 __IMPORTANT:__ This Plugin requires ODIN Voice Chat Plugin version 20208.1.0 or newer (ODIN v2) and is not compatible with Version 1.x! A version compatible with Odin 1.x can be found in this [repository](https://github.com/4Players/odin-unreal-wwise-adapter-1.x).
 
+The plugin was tested with Wwise 2025.1 and Wwise 2026.1.
+
 ## Guide
 
-Following is a short guide outlining the integration of the Plugin into your Unreal Engine project. Alternatively you can look it up in our [Developer Documentation](https://docs.4players.io/voice/unreal/next/guides/odin-wwise/).
+Following is a short guide outlining the integration of the Plugin into your Unreal Engine project. Alternatively you can look it up in our [Developer Documentation](https://docs.4players.io/voice/unreal/guides/odin-wwise/).
 
 ## Getting Started
 
@@ -41,7 +43,7 @@ This repository contains a source plugin. To install it:
 
 The `UAkOdinInputComponent` requires a Wwise Event to playback the Odin Audio Data in your Unreal Project. This enables you to define additional properties and effects in Wwise that should be applied to the voice chat audio. For instance, this allows audio designers to apply spatial audio processing to the voice chat.
 
-To provide Unreal with the correct Wwise Event you need to add an Audio Input Plugin Source to your Soundbank. An example of this can be found in the [sample project](https://github.com/4Players/odin-unreal-wwise). To achieve this, you can follow these steps:
+To provide Unreal with the correct Wwise Event you need to add an Audio Input Plugin Source to your Soundbank. An example of this can be found in the [Wwise branch of our Minimal Samples](https://github.com/4Players/odin-unreal-minimal-samples/tree/v2.x/wwise-adapter-sample). To achieve this, you can follow these steps:
 
 - In the `Audio` tab of the Wwise Project Explorer right-click on the wanted work unit of the `Containers` and add a `New Child->Audio Input`.
 - Make adjustments to it like needed in your project.

@@ -21,6 +21,8 @@ class UAkOdinInputComponent : public UAkAudioInputComponent
 	GENERATED_BODY()
 
 public:
+	UAkOdinInputComponent(const FObjectInitializer& ObjectInitializer);
+
 	/**
 	 * Assigns a decoder to the input component and initializes the sound generator.
 	 *

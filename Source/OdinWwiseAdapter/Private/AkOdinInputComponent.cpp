@@ -5,6 +5,15 @@
 #include "OdinAudio/OdinDecoder.h"
 #include "OdinAudio/OdinSoundGenerator.h"
 
+UAkOdinInputComponent::UAkOdinInputComponent(const FObjectInitializer& ObjectInitializer)
+	: Super(ObjectInitializer)
+{
+	// UAkComponent no longer ticks by default since Wwise 2026.1. TickComponent has to run, because it drains the
+	// decoder while the voice is virtual. Wwise 2025.1 already uses the same values.
+	PrimaryComponentTick.bCanEverTick = true;
+	PrimaryComponentTick.bAllowTickOnDedicatedServer = false;
+}
+
 void UAkOdinInputComponent::AssignOdinDecoder(UOdinDecoder* Decoder)
 {
 	if (!IsValid(Decoder))
